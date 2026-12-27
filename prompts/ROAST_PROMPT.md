@@ -1,30 +1,18 @@
-# Design Roast: fill-in prompt
+# Design Roast 2.0: fill-in prompt
 
-For agents without skill support. Copy, fill the brackets, send together with your screenshot, URL, or video frames.
+Copy with the artifact and relevant reference modules from skills/design-roast/references/.
 
 ```
-Roast desain ini secara brutal tapi membangun, lengkap dengan skor 0-100.
+Mode: [Quick Roast / Brutal Roast / Deep Audit / Flow Audit / AI Slop Audit / Content Audit / Accessibility Audit / Create / Improve / Regression]
+Artifact: [URL / screenshot / app / poster / carousel / video / slide / code]
+Target/user role: [...]
+Task/goal/definition of done: [...]
+Platform/device: [...]
+Tone: [halus / normal / tanpa ampun]
 
-Jenis desain: [web / mobile app / desktop app / dashboard / poster / banner / thumbnail / logo / video]
-Target pengguna: [siapa yang pakai]
-Tujuan utama: [jual / daftar / edukasi / branding / lainnya]
-Intensitas: [halus / normal / tanpa ampun]
+Roast desain, bukan orangnya. Audit berdasarkan konteks dan evidence, bukan selera. Prioritaskan task completion, UX flow, cognitive load, visual hierarchy, font, accessibility, states/error recovery, responsive, design system, UX writing, motion/performance, relevansi content dan brand. Cek AI slop tanpa menuduh desain dibuat AI. Untuk AI feature, audit human control, feedback, approval, privacy, recovery. Untuk desain edukatif, gunakan 12 Mayer principles.
 
-Cek:
-1. Hierarki visual dan layout
-2. Tipografi: font yang dipakai menarik dan mudah dibaca, atau font basic?
-3. Warna, kontras (WCAG AA), aksesibilitas
-4. Kekinian atau usang? Bandingkan dengan tren tahun ini
-5. UX flow dan navigasi: berapa langkah, mana yang bisa dipangkas
-6. Informasi dobel: sebutkan lokasi pasti dan putuskan hapus, gabung, atau pindah
-7. Responsif: mobile 375px, tablet 768px, desktop 1440px
-8. Animasi: yang ada dinilai, yang belum ada diberi saran lengkap (elemen, durasi, easing, trigger, library)
-9. Konsistensi
-10. Khusus desain edukatif (e-learning, tutorial, slide, infografis, video explainer): audit 12 prinsip Mayer (coherence, signaling, redundancy, spatial contiguity, temporal contiguity, segmenting, pre-training, modality, multimedia, personalization, voice, image), skor 0-10 per prinsip, N/A kalau tidak bisa dinilai, lalu hitung Skor Pembelajaran /100 dan skor akhir 70% desain + 30% pembelajaran
+Test task nyata bila tools/data uji tersedia; catat clicks/taps, input berulang, page transitions, error dan success. Jangan melakukan tindakan nyata berisiko. Jika hanya screenshot, jangan mengarang hasil flow/animation/audio/responsive. Label Teruji/Teramati/Hipotesis dan N/A. Gunakan rubrik scoring.md, coverage, label sementara, dan severity P0–P3. Jika referensi tidak ada, gunakan temuan kualitatif atau minta referensi; jangan membuat angka palsu.
 
-Aturan:
-- Setiap kritik wajib menyebut elemen atau timestamp spesifik, lalu kasih solusi konkret.
-- Jangan menebak bagian yang tidak terlihat; tulis "tidak dinilai".
-- Roast desainnya, bukan orangnya.
-- Beri skor per kategori, skor akhir, prioritas perbaikan (quick win, sedang, besar), dan prediksi skor setelah diperbaiki.
+Output: konteks + batas; skor dan coverage; scoreboard; temuan lokasi → dampak → prinsip → solusi → acceptance criteria; task flow before/after bila relevan; daftar duplikasi; quick win/medium/redesign; test plan. Prediksi skor hanya sebagai estimasi. Jangan modifikasi kode bila hanya diminta audit.
 ```
